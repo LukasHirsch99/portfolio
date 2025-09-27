@@ -7,12 +7,27 @@ import Azure from "$lib/assets/icons/azure.svelte"
 import Blazor from "$lib/assets/icons/blazor.svelte"
 import Spring from "$lib/assets/icons/spring.svelte"
 import Arduino from "$lib/assets/icons/arduino.svelte"
+import React from "$lib/assets/icons/react.svelte"
+import Gemini from "$lib/assets/icons/gemini.svelte"
+import Kubernetes from "$lib/assets/icons/kubernetes.svelte"
 
 export const jobs: JobProps[] = [
   {
+    name: "Bitmovin",
+    date: "July - August 2025",
+    role: "Software Engineering Intern",
+    description: "Developed tooling to create industry-insight reports out of big data using AI",
+    icons: [
+      Spring,
+      React,
+      Gemini,
+      Kubernetes,
+    ],
+  },
+  {
     name: "Kappa FS",
     date: "April - August 2024",
-    role: "Software Engineer Intern",
+    role: "Software Engineering Intern",
     description: "Integrated a dashboard into an existing Blazor web application for monitoring and managing Azure IoT-Edge devices",
     icons: [
       Git,
@@ -35,7 +50,7 @@ export const jobs: JobProps[] = [
   {
     name: "Kappa FS",
     date: "July - August 2022",
-    role: "Software Engineer Intern",
+    role: "Software Engineering Intern",
     description: "Developed an analog sensor device for remote monitoring of existing filter systems as part of a diploma project",
     icons: [
       Git,
@@ -45,7 +60,7 @@ export const jobs: JobProps[] = [
   {
     name: "Kappa FS",
     date: "July - August 2021",
-    role: "Software Engineer Intern",
+    role: "Software Engineering Intern",
     description: "Designed and implemented a remote control solution for an electric fan system",
     icons: [
       Git,
