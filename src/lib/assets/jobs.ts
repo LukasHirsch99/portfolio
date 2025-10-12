@@ -16,7 +16,7 @@ export const jobs: JobProps[] = [
     name: "Bitmovin",
     date: "July - August 2025",
     role: "Software Engineering Intern",
-    description: "Developed tooling to create industry-insight reports out of big data using AI",
+    description: "Designed and implemented an AI-powered Video Industry Insights Report, turning billions of data points into meaningful insights",
     icons: [
       Spring,
       React,
