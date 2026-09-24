@@ -10,8 +10,19 @@ import Arduino from "$lib/assets/icons/arduino.svelte"
 import React from "$lib/assets/icons/react.svelte"
 import Gemini from "$lib/assets/icons/gemini.svelte"
 import Kubernetes from "$lib/assets/icons/kubernetes.svelte"
+import Typescript from "$lib/assets/icons/typescript.svelte"
 
 export const jobs: JobProps[] = [
+  {
+    name: "Cloudflight",
+    date: "July - August 2026",
+    role: "Software Engineering Intern",
+    description: "Built a TypeScript/Faker web UI for a Medusa-based webshop that generates realistic offers, orders, invoices, and price changes, streamlining test data creation for QA and developers.",
+    icons: [
+      Typescript,
+      Kubernetes,
+    ],
+  },
   {
     name: "Bitmovin",
     date: "July - August 2025",

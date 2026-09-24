@@ -1,7 +1,7 @@
 <script lang="ts">
   import picture from "$lib/assets/squareCrop-free.png";
   import Map from "$lib/assets/icons/map.svelte";
-  import Expirience from "$lib/components/experience/experience.svelte";
+  import Experience from "$lib/components/experience/experience.svelte";
 </script>
 
 <div
@@ -36,9 +36,9 @@
   </div>
 </div>
 
-<h2 class="text-3xl font-outfit font-semibold mt-12">Experience</h2>
+<h2 class="text-3xl font-outfit font-semibold mt-12 pb-2">Experience</h2>
 
-<Expirience />
+<Experience />
 
 <style>
   @keyframes spin {
