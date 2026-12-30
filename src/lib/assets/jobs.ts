@@ -1,16 +1,16 @@
-import type { JobProps } from "$lib/types/jobprops.svelte";
+import type { JobProps } from "#lib/types/jobprops.svelte";
 
-import Vue from "$lib/assets/icons/vue.svelte"
-import Git from "$lib/assets/icons/git.svelte"
-import CSharp from "$lib/assets/icons/csharp.svelte"
-import Azure from "$lib/assets/icons/azure.svelte"
-import Blazor from "$lib/assets/icons/blazor.svelte"
-import Spring from "$lib/assets/icons/spring.svelte"
-import Arduino from "$lib/assets/icons/arduino.svelte"
-import React from "$lib/assets/icons/react.svelte"
-import Gemini from "$lib/assets/icons/gemini.svelte"
-import Kubernetes from "$lib/assets/icons/kubernetes.svelte"
-import Typescript from "$lib/assets/icons/typescript.svelte"
+import Vue from "#lib/assets/icons/vue.svelte"
+import Git from "#lib/assets/icons/git.svelte"
+import CSharp from "#lib/assets/icons/csharp.svelte"
+import Azure from "#lib/assets/icons/azure.svelte"
+import Blazor from "#lib/assets/icons/blazor.svelte"
+import Spring from "#lib/assets/icons/spring.svelte"
+import Arduino from "#lib/assets/icons/arduino.svelte"
+import React from "#lib/assets/icons/react.svelte"
+import Gemini from "#lib/assets/icons/gemini.svelte"
+import Kubernetes from "#lib/assets/icons/kubernetes.svelte"
+import Typescript from "#lib/assets/icons/typescript.svelte"
 
 export const jobs: JobProps[] = [
   {

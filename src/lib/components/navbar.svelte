@@ -2,7 +2,7 @@
   import LinkedinLogo from "lucide-svelte/icons/linkedin";
   import GithubLogo from "lucide-svelte/icons/github";
   import MailLogo from "lucide-svelte/icons/mail";
-  import Button from "$lib/components/ui/button/button.svelte";
+  import Button from "#lib/components/ui/button/button.svelte";
   import Sun from "lucide-svelte/icons/sun";
   import Moon from "lucide-svelte/icons/moon";
   import { toggleMode } from "mode-watcher";

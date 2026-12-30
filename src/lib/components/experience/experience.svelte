@@ -1,7 +1,7 @@
 <script lang="ts">
-  import { jobs } from "$lib/assets/jobs";
-  import { projects } from "$lib/assets/projects";
-  import * as Tabs from "$lib/components/ui/tabs/index";
+  import { jobs } from "#lib/assets/jobs";
+  import { projects } from "#lib/assets/projects";
+  import * as Tabs from "#lib/components/ui/tabs/index";
 
   import TechIcon from "./tech-icon.svelte";
 </script>

@@ -1,7 +1,7 @@
 <script lang="ts">
-  import picture from "$lib/assets/squareCrop-free.png";
-  import Map from "$lib/assets/icons/map.svelte";
-  import Experience from "$lib/components/experience/experience.svelte";
+  import picture from "#lib/assets/squareCrop-free.png";
+  import Map from "#lib/assets/icons/map.svelte";
+  import Experience from "#lib/components/experience/experience.svelte";
 </script>
 
 <div

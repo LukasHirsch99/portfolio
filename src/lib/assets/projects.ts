@@ -1,13 +1,13 @@
-import type { ProjectProps } from "$lib/types/projectprops.svelte";
+import type { ProjectProps } from "#lib/types/projectprops.svelte";
 
-import Go from "$lib/assets/icons/go.svelte"
-import Flutter from "$lib/assets/icons/flutter.svelte"
-import Python from "$lib/assets/icons/python.svelte"
-import Spring from "$lib/assets/icons/spring.svelte"
-import React from "$lib/assets/icons/postrgesql.svelte"
-import Psql from "$lib/assets/icons/react.svelte"
-import Git from "$lib/assets/icons/git.svelte"
-import Svelte from "$lib/assets/icons/svelte.svelte"
+import Go from "#lib/assets/icons/go.svelte"
+import Flutter from "#lib/assets/icons/flutter.svelte"
+import Python from "#lib/assets/icons/python.svelte"
+import Spring from "#lib/assets/icons/spring.svelte"
+import React from "#lib/assets/icons/postrgesql.svelte"
+import Psql from "#lib/assets/icons/react.svelte"
+import Git from "#lib/assets/icons/git.svelte"
+import Svelte from "#lib/assets/icons/svelte.svelte"
 
 export const projects: ProjectProps[] = [
   {
